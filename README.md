@@ -13,11 +13,12 @@
 
 ## About
 
-I'm a full-stack developer based in Delhi NCR, India, working as an **Associate Software Engineer at Energyforge Equipments & Engineers LLP**. I build internal tools, booking platforms and business websites, from database and API to the finished interface.
+I'm a full-stack developer based in Delhi NCR, India, working as an **Associate Software Engineer at Energyforge Equipments & Engineers LLP**. I build internal tools, booking platforms and SEO-friendly business websites, from database and API to the finished interface.
 
 - **Backend:** Python, Django REST Framework, PHP, Laravel, MySQL, PostgreSQL
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS
 - **CMS:** WordPress and Elementor, including custom widgets and theme work
+- **SEO:** on-page SEO, meta tags, structured data, sitemaps and page speed
 - **Open to:** freelance projects and collaborations
 
 ## Featured Projects
