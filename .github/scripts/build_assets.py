@@ -17,7 +17,7 @@ ROLES = [
     "Full-Stack Developer",
     "React · Next.js · TypeScript",
     "Python · Django · REST APIs",
-    "Turning ideas into products",
+    "PHP · Laravel · WordPress",
 ]
 
 
@@ -103,7 +103,7 @@ def header() -> str:
       <animate attributeName="r" values="5;12" dur="1.2s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.9;0" dur="1.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="114" y="279" class="pill">Available for work</text>
+    <text x="114" y="279" class="pill">Open to freelance</text>
   </g>
 </svg>
 """
@@ -111,36 +111,36 @@ def header() -> str:
 
 # ------------------------------------------------------------------ cards
 PROJECTS = [
-    dict(slug="portfolio", title="Developer Portfolio", accent=("#6366f1", "#22d3ee"),
-         kicker="FEATURED · LIVE",
-         desc=["ATS-friendly portfolio with dark/light mode,",
-               "Framer Motion animations and a JSON data layer."],
-         tags=["React", "TypeScript", "Vite", "Tailwind"]),
     dict(slug="library", title="Library Seat Booking", accent=("#f59e0b", "#ef4444"),
-         kicker="FULL-STACK · SAAS",
-         desc=["Hourly study-seat booking with memberships,",
-               "reviews, notifications and an analytics panel."],
-         tags=["Next.js", "Django REST", "Zustand", "Framer"]),
+         kicker="FULL-STACK · LIVE",
+         desc=["Shift-wise study-seat booking with memberships,",
+               "payments, reviews and an analytics panel."],
+         tags=["Next.js", "TypeScript", "Django REST", "PostgreSQL"]),
+    dict(slug="hometeacherhub", title="HomeTeacherHub", accent=("#6366f1", "#22d3ee"),
+         kicker="FULL-STACK · DEMO",
+         desc=["Home-tuition platform with tutor signup, lead",
+               "unlocks, plans, invoices and an admin CRM."],
+         tags=["Laravel", "PHP", "Blade", "PHPUnit"]),
+    dict(slug="offlinepdf", title="OfflinePDF Studio", accent=("#0ea5e9", "#6366f1"),
+         kicker="DESKTOP APP · PYTHON",
+         desc=["PDF editor for Windows and macOS that works",
+               "fully offline, with OCR and style matching."],
+         tags=["Python", "PySide6", "PyMuPDF", "RapidOCR"]),
     dict(slug="roomscholars", title="Room Scholars", accent=("#10b981", "#3b82f6"),
          kicker="FULL-STACK · PROPTECH",
-         desc=["Student-housing platform for the UK — listings,",
-               "advanced filters, enquiry & newsletter APIs."],
+         desc=["Student-housing platform for the UK: listings,",
+               "advanced filters, enquiry and newsletter APIs."],
          tags=["Next.js 16", "TypeScript", "MySQL", "Tailwind"]),
     dict(slug="events", title="Event Directory", accent=("#ec4899", "#8b5cf6"),
          kicker="BACKEND · PLATFORM",
-         desc=["Event management & social posting platform",
+         desc=["Event management and social posting platform",
                "with auth, email/SMS blasts and admin dashboard."],
-         tags=["Django", "Python", "HTML", "CSS"]),
-    dict(slug="shining", title="Shi-ning Services", accent=("#0ea5e9", "#6366f1"),
-         kicker="CLIENT · LIVE",
-         desc=["Dynamic business website with a Django backend,",
-               "responsive UI and integrated contact forms."],
-         tags=["Django", "HTML", "CSS", "JavaScript"]),
-    dict(slug="chess", title="Chess Game", accent=("#a3e635", "#14b8a6"),
-         kicker="GAME · LIVE",
-         desc=["Playable in-browser chess game with move",
-               "handling, built with vanilla web tech."],
-         tags=["JavaScript", "HTML", "CSS"]),
+         tags=["Django", "Python", "MySQL"]),
+    dict(slug="portfolio", title="Developer Portfolio", accent=("#a3e635", "#14b8a6"),
+         kicker="FRONTEND · LIVE",
+         desc=["Personal portfolio with dark/light mode,",
+               "Framer Motion and a JSON data layer."],
+         tags=["React", "TypeScript", "Vite", "Tailwind"]),
 ]
 
 
